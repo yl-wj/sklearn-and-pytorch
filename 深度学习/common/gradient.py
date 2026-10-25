@@ -1,7 +1,7 @@
 # 中心差分，返回函数在某点处的导数值
 import numpy as np
 
-
+# 中心差分，返回函数在某点处的导数值
 def numerical_diff(f, x):
     h = 1e-2
     return (f(x+h) - f(x-h))/(2*h)
@@ -41,13 +41,15 @@ def numerical_gradient(f, X):
 
 # 梯度下降法
 def gradient_descent(f, init_x, lr=0.01, iterations=100):
-    x = init_x
-    x_history = []  # 记录参数x变化轨迹
-    # 循环迭代
-    for i in range(iterations):
-        x_history.append(x.copy())
-        # 计算当前点处的梯度向量
-        grad = numerical_gradient(f, x)
-        # 更新x（参数）
-        x -= lr * grad
-    return x, np.array(x_history)
+    i = 0
+    x_history = []
+    while i < iterations :
+        x_history.append(init_x.copy())
+
+        init_x = init_x - lr * numerical_gradient(f, init_x)
+        i += 1
+        print(f"i: {i}, init_x: {init_x}")
+
+    return init_x,np.array(x_history)
+
+
