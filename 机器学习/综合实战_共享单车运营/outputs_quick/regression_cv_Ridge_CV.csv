@@ -1,0 +1,3 @@
+﻿params,mean_test_score,std_test_score,rank_test_score
+{'model__alpha': 1.0},-77.85284327834856,12.266966159879196,1
+{'model__alpha': 30.0},-78.19304920928049,11.058948275208692,2

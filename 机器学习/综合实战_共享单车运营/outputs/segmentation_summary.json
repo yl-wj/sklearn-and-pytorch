@@ -1,0 +1,8 @@
+{
+  "selected_k": 3,
+  "selection": "highest training silhouette",
+  "training_days": 512,
+  "pca_two_components_explained": 0.8289976064836565,
+  "silhouette": 0.4065370943676771,
+  "scope": "日型基于整天实际需求，是事后复盘；不能在早晨输入尚未发生的全天需求来预测。"
+}

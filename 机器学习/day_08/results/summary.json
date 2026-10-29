@@ -1,0 +1,237 @@
+{
+  "01_decision_tree": {
+    "lesson": "决策树",
+    "data": "sklearn 自带 Wine，真实小型分类数据",
+    "selected_max_depth": "2",
+    "test": {
+      "accuracy": 0.8611111111111112,
+      "balanced_accuracy": 0.876984126984127,
+      "macro_f1": 0.8716049382716049
+    },
+    "report": {
+      "class_0": {
+        "precision": 0.7333333333333333,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.8148148148148148,
+        "support": 12.0
+      },
+      "class_1": {
+        "precision": 0.9090909090909091,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.8,
+        "support": 14.0
+      },
+      "class_2": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "accuracy": 0.8611111111111112,
+      "macro avg": {
+        "precision": 0.8808080808080808,
+        "recall": 0.876984126984127,
+        "f1-score": 0.8716049382716049,
+        "support": 36.0
+      },
+      "weighted avg": {
+        "precision": 0.8757575757575756,
+        "recall": 0.8611111111111112,
+        "f1-score": 0.8604938271604938,
+        "support": 36.0
+      }
+    }
+  },
+  "02_random_forest": {
+    "lesson": "随机森林",
+    "selected_by_validation": "RandomForest",
+    "test": {
+      "accuracy": 0.9722222222222222,
+      "balanced_accuracy": 0.9761904761904763,
+      "macro_f1": 0.974320987654321
+    },
+    "forest_oob_accuracy": 0.9716981132075472,
+    "note": "OOB 只利用各棵树没抽到的训练样本；最终测试集仍单独保留。置换重要性不代表因果影响。"
+  },
+  "03_boosting": {
+    "lesson": "Boosting",
+    "data": "可控生成的建筑日能耗，非真实采集数据",
+    "selected_by_validation": "GBDT",
+    "test": {
+      "mae": 14.218541444108896,
+      "rmse": 18.010492976601114,
+      "r2": 0.9602185219258541
+    },
+    "note": "本例样本独立，采用随机切分。真实小时序列需按时间验证，不能照搬该切分。"
+  },
+  "04_svm": {
+    "lesson": "SVM",
+    "data": "make_moons 控制生成的双月样本",
+    "selected_by_validation": "RBF_SVC",
+    "test": {
+      "accuracy": 0.975,
+      "balanced_accuracy": 0.975,
+      "macro_f1": 0.975
+    },
+    "note": "decision_function 是决策分数，不是概率；RBF 核在原输入空间显示的 ±1 等值线不是欧氏距离。"
+  },
+  "05_naive_bayes": {
+    "lesson": "朴素贝叶斯",
+    "gaussian_var_smoothing": 1e-11,
+    "test": {
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "sms_examples": 6,
+    "sms_demonstration": [
+      {
+        "text": "明天 上午 一起 开会 请 确认",
+        "predicted_spam": 0,
+        "spam_score": 0.00011621952512846596
+      },
+      {
+        "text": "点击 链接 领取 中奖 奖金",
+        "predicted_spam": 1,
+        "spam_score": 0.9999411566468849
+      },
+      {
+        "text": "周末 回家 一起 吃饭",
+        "predicted_spam": 0,
+        "spam_score": 0.009948653715878978
+      },
+      {
+        "text": "低息 贷款 无需 抵押 立即 到账",
+        "predicted_spam": 1,
+        "spam_score": 0.9999341468895704
+      },
+      {
+        "text": "免费 课程 明天 在 学校 开始",
+        "predicted_spam": 0,
+        "spam_score": 0.13936950106157106
+      },
+      {
+        "text": "项目 文件 请 回复 确认",
+        "predicted_spam": 0,
+        "spam_score": 0.005668592924066973
+      }
+    ],
+    "note": "连续特征用 GaussianNB；非负词频用 MultinomialNB。短信为手工演示，不报告泛化准确率。"
+  },
+  "06_mlp": {
+    "lesson": "MLP",
+    "data": "sklearn 自带 Digits，1797 个 8×8 数字样本",
+    "selected_by_validation": "MLP",
+    "test": {
+      "accuracy": 0.9638888888888889,
+      "balanced_accuracy": 0.9634084084084084,
+      "macro_f1": 0.963019966385346
+    },
+    "mlp_epochs": 61,
+    "mlp_parameter_shapes": [
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        32
+      ],
+      [
+        32,
+        10
+      ]
+    ],
+    "note": "内部早停数据仅来自训练部分，外部验证用于比较模型。该随机早停适用于本例独立样本，不用于小时序列。"
+  },
+  "07_dbscan": {
+    "lesson": "DBSCAN",
+    "data": "模拟双月 + 均匀干扰，880 个样本",
+    "eps": 0.18,
+    "clusters": 2,
+    "noise_fraction": 0.06363636363636363,
+    "silhouette_without_noise": 0.3855083582860516,
+    "note": "轮廓系数会偏好紧凑凸簇；不能只凭这个数判断弯曲形状的聚类优劣。-1 也不等于已确认的数据错误。"
+  },
+  "08_anomaly_detection": {
+    "lesson": "异常检测",
+    "data": "模拟传感数据，评估标签来自已知注入机制",
+    "training_rows": 1632,
+    "test_rows": 400,
+    "flagged_fraction": 0.075,
+    "test": {
+      "precision": 0.8,
+      "recall": 0.48,
+      "f1": 0.6,
+      "roc_auc": 0.9386285714285716,
+      "average_precision": 0.7420862101957811
+    },
+    "note": "训练 contamination=2% 不保证新数据也标记 2%。真实工厂没有确认标签时，只能先生成复核名单。"
+  },
+  "09_model_evaluation": {
+    "lesson": "模型评价与防泄漏",
+    "best_params": {
+      "model__C": 1,
+      "model__gamma": "scale"
+    },
+    "train_cv_macro_f1": 0.9904761904761905,
+    "validation": {
+      "accuracy": 0.9722222222222222,
+      "balanced_accuracy": 0.9722222222222222,
+      "macro_f1": 0.9740129935032483
+    },
+    "test": {
+      "accuracy": 0.9722222222222222,
+      "balanced_accuracy": 0.9666666666666667,
+      "macro_f1": 0.9709618874773139
+    },
+    "saved_pipeline_roundtrip": true,
+    "note": "Wine 使用独立样本的分层 CV；图右仅演示时序切分。时序业务应使用过去预测未来。"
+  },
+  "10_uncertainty_and_monitoring": {
+    "lesson": "预测区间、代价阈值与漂移监控",
+    "data": "独立生成的模拟建筑能耗数据",
+    "regression_test": {
+      "mae": 12.761605825974119,
+      "rmse": 16.292612167966205,
+      "r2": 0.9697878405105501
+    },
+    "nominal_coverage": 0.9,
+    "test_coverage": 0.8931818181818182,
+    "interval_radius": 27.18688958571829,
+    "calibration_rows": 440,
+    "high_energy_cutoff": 356.3324440187391,
+    "alert_threshold": 0.52,
+    "test_policies": [
+      {
+        "policy": "default_0.5",
+        "threshold": 0.5,
+        "tn": 279,
+        "fp": 46,
+        "fn": 20,
+        "tp": 95,
+        "precision": 0.6737588652482269,
+        "recall": 0.8260869565217391,
+        "f1": 0.7421875,
+        "roc_auc": 0.9343678929765887,
+        "average_precision": 0.8589429300278077,
+        "cost": 146.0
+      },
+      {
+        "policy": "calibration_cost",
+        "threshold": 0.52,
+        "tn": 281,
+        "fp": 44,
+        "fn": 20,
+        "tp": 95,
+        "precision": 0.6834532374100719,
+        "recall": 0.8260869565217391,
+        "f1": 0.7480314960629921,
+        "roc_auc": 0.9343678929765887,
+        "average_precision": 0.8589429300278077,
+        "cost": 144.0
+      }
+    ],
+    "note": "分割保形预测需要适当可交换性；时序漂移下不承诺名义覆盖率。阈值选择不是概率校准，PSI 门槛不是普适定律。"
+  }
+}

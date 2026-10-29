@@ -1,0 +1,5 @@
+﻿params,mean_test_score,std_test_score,rank_test_score
+"{'model__l2_regularization': 1.0, 'model__max_leaf_nodes': 15}",-59.50716267703519,13.553431339671063,4
+"{'model__l2_regularization': 1.0, 'model__max_leaf_nodes': 31}",-58.781338717568474,13.743997215025516,2
+"{'model__l2_regularization': 10.0, 'model__max_leaf_nodes': 15}",-59.454867538247925,14.14230487781032,3
+"{'model__l2_regularization': 10.0, 'model__max_leaf_nodes': 31}",-57.21592906598749,12.89245653468661,1

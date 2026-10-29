@@ -1,0 +1,43 @@
+{
+  "lesson": "决策树",
+  "data": "sklearn 自带 Wine，真实小型分类数据",
+  "selected_max_depth": "2",
+  "test": {
+    "accuracy": 0.8611111111111112,
+    "balanced_accuracy": 0.876984126984127,
+    "macro_f1": 0.8716049382716049
+  },
+  "report": {
+    "class_0": {
+      "precision": 0.7333333333333333,
+      "recall": 0.9166666666666666,
+      "f1-score": 0.8148148148148148,
+      "support": 12.0
+    },
+    "class_1": {
+      "precision": 0.9090909090909091,
+      "recall": 0.7142857142857143,
+      "f1-score": 0.8,
+      "support": 14.0
+    },
+    "class_2": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "accuracy": 0.8611111111111112,
+    "macro avg": {
+      "precision": 0.8808080808080808,
+      "recall": 0.876984126984127,
+      "f1-score": 0.8716049382716049,
+      "support": 36.0
+    },
+    "weighted avg": {
+      "precision": 0.8757575757575756,
+      "recall": 0.8611111111111112,
+      "f1-score": 0.8604938271604938,
+      "support": 36.0
+    }
+  }
+}

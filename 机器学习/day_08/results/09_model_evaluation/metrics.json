@@ -1,0 +1,20 @@
+{
+  "lesson": "模型评价与防泄漏",
+  "best_params": {
+    "model__C": 1,
+    "model__gamma": "scale"
+  },
+  "train_cv_macro_f1": 0.9904761904761905,
+  "validation": {
+    "accuracy": 0.9722222222222222,
+    "balanced_accuracy": 0.9722222222222222,
+    "macro_f1": 0.9740129935032483
+  },
+  "test": {
+    "accuracy": 0.9722222222222222,
+    "balanced_accuracy": 0.9666666666666667,
+    "macro_f1": 0.9709618874773139
+  },
+  "saved_pipeline_roundtrip": true,
+  "note": "Wine 使用独立样本的分层 CV；图右仅演示时序切分。时序业务应使用过去预测未来。"
+}

@@ -1,0 +1,11 @@
+{
+  "lesson": "SVM",
+  "data": "make_moons 控制生成的双月样本",
+  "selected_by_validation": "RBF_SVC",
+  "test": {
+    "accuracy": 0.975,
+    "balanced_accuracy": 0.975,
+    "macro_f1": 0.975
+  },
+  "note": "decision_function 是决策分数，不是概率；RBF 核在原输入空间显示的 ±1 等值线不是欧氏距离。"
+}

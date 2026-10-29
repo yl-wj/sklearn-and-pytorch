@@ -1,0 +1,25 @@
+{
+  "finished_at_utc": "2026-10-23T05:45:50.223676+00:00",
+  "seed": 42,
+  "python": "3.13.16",
+  "numpy": "2.5.3",
+  "pandas": "3.0.6",
+  "scikit-learn": "1.9.1",
+  "matplotlib": "3.11.2",
+  "source_sha256": {
+    "01_decision_tree.py": "7a0ddc87e0abed642269a9b459ba4fae3bc4690337d56700198331a60309d1c3",
+    "02_random_forest.py": "d08d72bdf5475876959c5614bd7743faf06a9a79035b5ed77b2c710f90993320",
+    "03_boosting.py": "e8af1aa7bd56299856a85fb3a7bc0150f27f6aea6d4a46b6ccf35653dcb8ec8f",
+    "04_svm.py": "d6c3f3b5a0cf3c9df25da319f6bab9f71a46f173c1f06d3b36d826f100864e7e",
+    "05_naive_bayes.py": "82480e13f1983b4fd37d7db33573cda2de7a074a17864da2fee065f5158e161c",
+    "06_mlp.py": "3d31b21159f6302fb1f54befdb8e276d341a65832f1ac2aa461f2b0164333e92",
+    "07_dbscan.py": "3a3077f5fb41cf00b5cc29127e1dedc36290057b409e273b9c7c9aa9d406cf11",
+    "08_anomaly_detection.py": "26f0ae344c1808d6157cb19e7e15120ade8e71d8b6e68bf27478e1379dd8224b",
+    "09_model_evaluation.py": "de7dc7618c242f2584bfb0be93048d0ebbeb2d311b9e9b0b26504ba91784d118",
+    "10_uncertainty_and_monitoring.py": "2a85d0cbace07b36f2340a114c3ff7684e1fa3e4ba4c87d45836f3c17147e273",
+    "_common.py": "f7897f405bb5e0c74a1127e878662b7a76a87f66a469c3c1a0ba8d8927901191",
+    "run_all.py": "8c4739b8769720a9a04744beb38a4c310b52271cc7131771f26a1669c9921730",
+    "test_learning_contracts.py": "9c73fc808ffd5796a10fe6f86c278c02eb0f0abe981459f3eb5d4ac1c9e95747"
+  },
+  "data": "Wine/Digits 为 sklearn 自带数据；其余数值案例为模拟，短信为手工编写，无联网下载。"
+}

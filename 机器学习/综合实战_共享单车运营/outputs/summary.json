@@ -1,0 +1,226 @@
+{
+  "exploration": {
+    "training_rows": 12259,
+    "encoded_columns": 58,
+    "constant_encoded_columns": 0,
+    "high_demand_cutoff": 235.0
+  },
+  "gradient_descent": {
+    "training_subsample": 2500,
+    "validation_results": [
+      {
+        "method": "BGD",
+        "mae": 136.36553564924114,
+        "rmse": 171.56983452058932,
+        "r2": 0.3778755141926903,
+        "final_half_mse": 0.25975362013724823
+      },
+      {
+        "method": "SGD",
+        "mae": 136.89668015499498,
+        "rmse": 172.00734036173878,
+        "r2": 0.37469861386094994,
+        "final_half_mse": 0.25974360267413815
+      },
+      {
+        "method": "Mini-batch",
+        "mae": 136.90409166851487,
+        "rmse": 171.48783865535438,
+        "r2": 0.3784700178362608,
+        "final_half_mse": 0.25997920003124153
+      },
+      {
+        "method": "Least squares",
+        "mae": 136.19444363351639,
+        "rmse": 171.6733375181817,
+        "r2": 0.3771246692419582,
+        "final_half_mse": 0.25955137541489537
+      }
+    ]
+  },
+  "regression": {
+    "winner": "HistGradientBoosting_CV",
+    "selected_by": "lowest validation MAE",
+    "searches": {
+      "Ridge_CV": {
+        "params": {
+          "model__alpha": 0.1
+        },
+        "cv_mae": 73.4621185031675
+      },
+      "HistGradientBoosting_CV": {
+        "params": {
+          "model__l2_regularization": 10.0,
+          "model__max_leaf_nodes": 31
+        },
+        "cv_mae": 57.21592906598749
+      }
+    },
+    "test": {
+      "mae": 53.069029531224295,
+      "rmse": 77.54664722861745,
+      "r2": 0.8520191676713332
+    },
+    "test_baselines": [
+      {
+        "model": "GlobalMean",
+        "mae": 156.76623515399035,
+        "rmse": 209.88836408077142,
+        "r2": -0.0840670383254587
+      },
+      {
+        "model": "CalendarMean",
+        "mae": 92.13296308520766,
+        "rmse": 133.6118028619229,
+        "r2": 0.5606920499054427
+      },
+      {
+        "model": "HistGradientBoosting_CV",
+        "mae": 53.069029531224295,
+        "rmse": 77.54664722861745,
+        "r2": 0.8520191676713332
+      }
+    ],
+    "nominal_coverage": 0.9,
+    "interval_radius": 124.96950559577891,
+    "calibration_rows": 1440,
+    "test_coverage": 0.8939114391143912,
+    "mean_interval_width": 217.4247536181047,
+    "caveat": "时间序列不保证可交换性；90% 是名义覆盖率，应查看实际测试覆盖率。"
+  },
+  "classification": {
+    "binary_winner": "HistGradientBoosting",
+    "selected_by": "highest validation average precision",
+    "high_demand_cutoff": 235.0,
+    "low_demand_cutoff": 61.0,
+    "alert_threshold": 0.13,
+    "false_negative_cost": 5.0,
+    "false_positive_cost": 1.0,
+    "test_prevalence": 0.38099630996309963,
+    "test_default": {
+      "threshold": 0.5,
+      "accuracy": 0.8925276752767528,
+      "precision": 0.9001349527665317,
+      "recall": 0.8075060532687651,
+      "f1": 0.8513082322910019,
+      "roc_auc": 0.9655135084420998,
+      "average_precision": 0.9365156702157788,
+      "tn": 1268,
+      "fp": 74,
+      "fn": 159,
+      "tp": 667,
+      "cost": 869.0,
+      "cost_per_hour": 0.400830258302583
+    },
+    "test_selected_threshold": {
+      "threshold": 0.13,
+      "accuracy": 0.8828413284132841,
+      "precision": 0.7760617760617761,
+      "recall": 0.9733656174334141,
+      "f1": 0.8635875402792696,
+      "roc_auc": 0.9655135084420998,
+      "average_precision": 0.9365156702157788,
+      "tn": 1110,
+      "fp": 232,
+      "fn": 22,
+      "tp": 804,
+      "cost": 342.0,
+      "cost_per_hour": 0.1577490774907749
+    },
+    "multiclass_winner": "OvR",
+    "multiclass_test": {
+      "低需求": {
+        "precision": 0.8823529411764706,
+        "recall": 0.7667731629392971,
+        "f1-score": 0.8205128205128205,
+        "support": 626.0
+      },
+      "常规需求": {
+        "precision": 0.6748911465892597,
+        "recall": 0.6494413407821229,
+        "f1-score": 0.6619217081850534,
+        "support": 716.0
+      },
+      "高需求": {
+        "precision": 0.7529411764705882,
+        "recall": 0.8523002421307506,
+        "f1-score": 0.7995457126632595,
+        "support": 826.0
+      },
+      "accuracy": 0.7606088560885609,
+      "macro avg": {
+        "precision": 0.7700617547454396,
+        "recall": 0.7561715819507236,
+        "f1-score": 0.7606600804537113,
+        "support": 2168.0
+      },
+      "weighted avg": {
+        "precision": 0.7645315562265159,
+        "recall": 0.7606088560885609,
+        "f1-score": 0.760148398229417,
+        "support": 2168.0
+      }
+    },
+    "note": "阈值校准不是概率校准；high_score 是模型分数，不是经过验证的精确发生概率。"
+  },
+  "segmentation": {
+    "selected_k": 3,
+    "selection": "highest training silhouette",
+    "training_days": 512,
+    "pca_two_components_explained": 0.8289976064836565,
+    "silhouette": 0.4065370943676771,
+    "scope": "日型基于整天实际需求，是事后复盘；不能在早晨输入尚未发生的全天需求来预测。"
+  },
+  "extra_algorithms": {
+    "binary_validation": [
+      {
+        "model": "RBF_SVM",
+        "training_rows": 4000,
+        "validation_accuracy": 0.9013888888888889,
+        "validation_roc_auc": 0.9762852346916674,
+        "validation_average_precision": 0.9759056723165327
+      },
+      {
+        "model": "GaussianNB",
+        "training_rows": 4000,
+        "validation_accuracy": 0.8638888888888889,
+        "validation_roc_auc": 0.8744585228503357,
+        "validation_average_precision": 0.8155286190585725
+      }
+    ],
+    "neural_network": {
+      "training_rows": 4000,
+      "iterations": 161,
+      "reached_iteration_limit": false,
+      "validation_macro_f1": 0.8307091403592463
+    },
+    "anomaly_detection": {
+      "validation_flagged": 116,
+      "validation_flagged_fraction": 0.08055555555555556,
+      "note": "没有人工异常标签，无法报告检测准确率；罕见天气不等于错误，不自动删除。"
+    },
+    "density_clustering": {
+      "sample_rows": 4000,
+      "eps": 0.25,
+      "min_samples": 15,
+      "clusters": 3,
+      "noise_fraction": 0.069,
+      "pca_explained_variance": 0.8227783198850094
+    },
+    "scope": "补充实验只查看验证集，不读取测试集，不修改主项目已经冻结的模型。"
+  },
+  "monitoring": {
+    "rows": 2168,
+    "unknown_category_fractions": {
+      "hour": 0.0,
+      "month": 0.0,
+      "weekday": 0.0,
+      "holiday": 0.0,
+      "workingday": 0.0,
+      "weathersit": 0.0
+    },
+    "numeric_review_flags": 3,
+    "interpretation": "PSI>0.2 只是演示复核门槛；季节变化也会造成漂移，不能据此自动判定模型失效。",
+    "small_batch_note": "小批次 PSI 不稳定，正式监控需固定窗口、季节基线及足够样本。"
+  }
+}

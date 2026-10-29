@@ -1,0 +1,43 @@
+{
+  "lesson": "朴素贝叶斯",
+  "gaussian_var_smoothing": 1e-11,
+  "test": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "sms_examples": 6,
+  "sms_demonstration": [
+    {
+      "text": "明天 上午 一起 开会 请 确认",
+      "predicted_spam": 0,
+      "spam_score": 0.00011621952512846596
+    },
+    {
+      "text": "点击 链接 领取 中奖 奖金",
+      "predicted_spam": 1,
+      "spam_score": 0.9999411566468849
+    },
+    {
+      "text": "周末 回家 一起 吃饭",
+      "predicted_spam": 0,
+      "spam_score": 0.009948653715878978
+    },
+    {
+      "text": "低息 贷款 无需 抵押 立即 到账",
+      "predicted_spam": 1,
+      "spam_score": 0.9999341468895704
+    },
+    {
+      "text": "免费 课程 明天 在 学校 开始",
+      "predicted_spam": 0,
+      "spam_score": 0.13936950106157106
+    },
+    {
+      "text": "项目 文件 请 回复 确认",
+      "predicted_spam": 0,
+      "spam_score": 0.005668592924066973
+    }
+  ],
+  "note": "连续特征用 GaussianNB；非负词频用 MultinomialNB。短信为手工演示，不报告泛化准确率。"
+}

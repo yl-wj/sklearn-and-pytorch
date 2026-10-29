@@ -1,0 +1,26 @@
+{
+  "lesson": "MLP",
+  "data": "sklearn 自带 Digits，1797 个 8×8 数字样本",
+  "selected_by_validation": "MLP",
+  "test": {
+    "accuracy": 0.9638888888888889,
+    "balanced_accuracy": 0.9634084084084084,
+    "macro_f1": 0.963019966385346
+  },
+  "mlp_epochs": 61,
+  "mlp_parameter_shapes": [
+    [
+      64,
+      64
+    ],
+    [
+      64,
+      32
+    ],
+    [
+      32,
+      10
+    ]
+  ],
+  "note": "内部早停数据仅来自训练部分，外部验证用于比较模型。该随机早停适用于本例独立样本，不用于小时序列。"
+}

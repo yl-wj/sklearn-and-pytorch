@@ -1,0 +1,14 @@
+{
+  "rows": 2168,
+  "unknown_category_fractions": {
+    "hour": 0.0,
+    "month": 0.0,
+    "weekday": 0.0,
+    "holiday": 0.0,
+    "workingday": 0.0,
+    "weathersit": 0.0
+  },
+  "numeric_review_flags": 3,
+  "interpretation": "PSI>0.2 只是演示复核门槛；季节变化也会造成漂移，不能据此自动判定模型失效。",
+  "small_batch_note": "小批次 PSI 不稳定，正式监控需固定窗口、季节基线及足够样本。"
+}

@@ -1,0 +1,5 @@
+﻿timestamp,estimated_rentals_per_hour,interval_lower,interval_upper,high_demand_score,high_demand_alert,demand_band,model_disagreement,suggestion,planned_service_capacity_per_hour,estimated_service_gap_per_hour
+2012-10-01 02:00:00,14.58,0,140,0.0005,False,低需求,False,按常规计划，持续观察,300,0
+2012-10-01 08:00:00,594.83,469,720,0.9919,True,高需求,False,优先核查高峰时段服务保障,300,295
+2012-10-01 18:00:00,644.21,519,770,0.9948,True,高需求,False,优先核查高峰时段服务保障,300,345
+2012-10-06 13:00:00,628.47,503,754,0.9907,True,高需求,False,优先核查高峰时段服务保障,300,329

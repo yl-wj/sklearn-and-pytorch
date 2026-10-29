@@ -1,0 +1,50 @@
+{
+  "winner": "RandomForest",
+  "selected_by": "lowest validation MAE",
+  "searches": {
+    "Ridge_CV": {
+      "params": {
+        "model__alpha": 1.0
+      },
+      "cv_mae": 77.85284327834856
+    },
+    "HistGradientBoosting_CV": {
+      "params": {
+        "model__l2_regularization": 1.0,
+        "model__max_leaf_nodes": 15
+      },
+      "cv_mae": 63.1949284429102
+    }
+  },
+  "test": {
+    "mae": 58.530493237927516,
+    "rmse": 84.81128327584409,
+    "r2": 0.8229945316119208
+  },
+  "test_baselines": [
+    {
+      "model": "GlobalMean",
+      "mae": 156.76623515399035,
+      "rmse": 209.88836408077142,
+      "r2": -0.0840670383254587
+    },
+    {
+      "model": "CalendarMean",
+      "mae": 92.13296308520766,
+      "rmse": 133.6118028619229,
+      "r2": 0.5606920499054427
+    },
+    {
+      "model": "RandomForest",
+      "mae": 58.530493237927516,
+      "rmse": 84.81128327584409,
+      "r2": 0.8229945316119208
+    }
+  ],
+  "nominal_coverage": 0.9,
+  "interval_radius": 118.77204761904784,
+  "calibration_rows": 1440,
+  "test_coverage": 0.8505535055350554,
+  "mean_interval_width": 206.3447150877519,
+  "caveat": "时间序列不保证可交换性；90% 是名义覆盖率，应查看实际测试覆盖率。"
+}

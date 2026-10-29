@@ -1,0 +1,50 @@
+{
+  "winner": "HistGradientBoosting_CV",
+  "selected_by": "lowest validation MAE",
+  "searches": {
+    "Ridge_CV": {
+      "params": {
+        "model__alpha": 0.1
+      },
+      "cv_mae": 73.4621185031675
+    },
+    "HistGradientBoosting_CV": {
+      "params": {
+        "model__l2_regularization": 10.0,
+        "model__max_leaf_nodes": 31
+      },
+      "cv_mae": 57.21592906598749
+    }
+  },
+  "test": {
+    "mae": 53.069029531224295,
+    "rmse": 77.54664722861745,
+    "r2": 0.8520191676713332
+  },
+  "test_baselines": [
+    {
+      "model": "GlobalMean",
+      "mae": 156.76623515399035,
+      "rmse": 209.88836408077142,
+      "r2": -0.0840670383254587
+    },
+    {
+      "model": "CalendarMean",
+      "mae": 92.13296308520766,
+      "rmse": 133.6118028619229,
+      "r2": 0.5606920499054427
+    },
+    {
+      "model": "HistGradientBoosting_CV",
+      "mae": 53.069029531224295,
+      "rmse": 77.54664722861745,
+      "r2": 0.8520191676713332
+    }
+  ],
+  "nominal_coverage": 0.9,
+  "interval_radius": 124.96950559577891,
+  "calibration_rows": 1440,
+  "test_coverage": 0.8939114391143912,
+  "mean_interval_width": 217.4247536181047,
+  "caveat": "时间序列不保证可交换性；90% 是名义覆盖率，应查看实际测试覆盖率。"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "complete",
+  "requested_lessons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "completed": [
+    "01_decision_tree",
+    "02_random_forest",
+    "03_boosting",
+    "04_svm",
+    "05_naive_bayes",
+    "06_mlp",
+    "07_dbscan",
+    "08_anomaly_detection",
+    "09_model_evaluation",
+    "10_uncertainty_and_monitoring"
+  ],
+  "elapsed_seconds": 8.704192199998943
+}

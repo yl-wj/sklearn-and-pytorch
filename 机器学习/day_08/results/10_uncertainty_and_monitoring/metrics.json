@@ -1,0 +1,46 @@
+{
+  "lesson": "预测区间、代价阈值与漂移监控",
+  "data": "独立生成的模拟建筑能耗数据",
+  "regression_test": {
+    "mae": 12.761605825974119,
+    "rmse": 16.292612167966205,
+    "r2": 0.9697878405105501
+  },
+  "nominal_coverage": 0.9,
+  "test_coverage": 0.8931818181818182,
+  "interval_radius": 27.18688958571829,
+  "calibration_rows": 440,
+  "high_energy_cutoff": 356.3324440187391,
+  "alert_threshold": 0.52,
+  "test_policies": [
+    {
+      "policy": "default_0.5",
+      "threshold": 0.5,
+      "tn": 279,
+      "fp": 46,
+      "fn": 20,
+      "tp": 95,
+      "precision": 0.6737588652482269,
+      "recall": 0.8260869565217391,
+      "f1": 0.7421875,
+      "roc_auc": 0.9343678929765887,
+      "average_precision": 0.8589429300278077,
+      "cost": 146.0
+    },
+    {
+      "policy": "calibration_cost",
+      "threshold": 0.52,
+      "tn": 281,
+      "fp": 44,
+      "fn": 20,
+      "tp": 95,
+      "precision": 0.6834532374100719,
+      "recall": 0.8260869565217391,
+      "f1": 0.7480314960629921,
+      "roc_auc": 0.9343678929765887,
+      "average_precision": 0.8589429300278077,
+      "cost": 144.0
+    }
+  ],
+  "note": "分割保形预测需要适当可交换性；时序漂移下不承诺名义覆盖率。阈值选择不是概率校准，PSI 门槛不是普适定律。"
+}

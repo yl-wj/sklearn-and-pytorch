@@ -1,0 +1,128 @@
+#!/usr/bin/env python
+# coding: utf-8
+
+# In[5]:
+
+
+import matplotlib.pyplot as plt  #导入matplotlib库
+import numpy as np  #导入numpy库
+import pandas as pd  #导入pandas库
+
+
+# In[6]:
+
+
+df = pd.read_csv(r'E:\课程学习\人工智能导论与基础算法实训\data\有监督学习\贝叶斯分类器\Iris.csv') #读取csv数据
+df.head()  #展示前五行数据
+
+
+# In[9]:
+
+
+#对训练集中的数据进行可视化
+a1 = df[df['Species'] == 'Iris-setosa'] #把Iris-setosa的数据筛选出来形成单独的数据集
+a2 = df[df['Species'] == 'Iris-versicolor'] #把Iris-versicolor的数据筛选出来形成单独的数据集  
+a3 = df[df['Species'] == 'Iris-virginica'] #把Iris-virginica数据筛选出来形成单独的数据集
+
+fig, ax = plt.subplots(figsize=(8,5))  #创建子图，大小为8*5
+ax.scatter(a1['SepalLengthCm'], a1['SepalWidthCm'], s=30, c='b', marker='o', label='Iris-setosa')
+#构建a1的散点图，设置散点形状为o
+ax.scatter(a2['SepalLengthCm'], a2['SepalWidthCm'], s=30, c='r', marker='x', label='Iris-versicolo')  
+#构建a2的散点图，设置散点形状为x
+ax.scatter(a3['SepalLengthCm'], a3['SepalWidthCm'], s=30, c='g', marker='^', label='Iris-virginica')  
+#构建a3的散点图，设置散点形状为x
+ax.legend()  #设置图例
+ax.set_xlabel('SepalLengthCm')  #设置x轴标签
+ax.set_ylabel('SepalWidthCm')  #设置y轴标签
+
+
+# In[10]:
+
+
+fig, ax = plt.subplots(figsize=(8,5))  #创建子图，大小为8*5
+ax.scatter(a1['PetalLengthCm'], a1['PetalWidthCm'], s=30, c='b', marker='o', label='Iris-setosa')
+#构建a1的散点图，设置散点形状为o
+ax.scatter(a2['PetalLengthCm'], a2['PetalWidthCm'], s=30, c='r', marker='x', label='Iris-versicolo')  
+#构建a2的散点图，设置散点形状为x
+ax.scatter(a3['PetalLengthCm'], a3['PetalWidthCm'], s=30, c='g', marker='^', label='Iris-virginica')  
+#构建a3的散点图，设置散点形状为x
+ax.legend(loc='upper right')  #设置图例
+ax.set_xlabel('PetalLengthCm')  #设置x轴标签
+ax.set_ylabel('PetalWidthCm')  #设置y轴标签
+
+
+# In[11]:
+
+
+X = df.iloc[:,1:5]  #取df的后5列为X变量
+y = df['Species'] #设置y变量
+
+# 把X、y转化为数组形式，以便于计算
+X = np.array(X.values)  
+y = np.array(y.values)
+
+len(y)
+
+
+# In[12]:
+
+
+from sklearn.model_selection import train_test_split  
+#以25%的数据构建测试样本，剩余作为训练样本
+X_train,X_test,y_train,y_test=train_test_split(X,y,test_size=0.5,random_state =1)
+
+
+# In[13]:
+
+
+X_train.shape,X_test.shape,y_train.shape,y_test.shape
+
+
+# In[14]:
+
+
+from sklearn.naive_bayes import GaussianNB #导入高斯朴素贝叶斯分类包
+GNB = GaussianNB()  #设定模型为高斯朴素贝叶斯
+GNB.fit(X_train, y_train) #训练数据
+
+
+# In[15]:
+
+
+print(GNB.class_prior_)#获取各个类标记对应的先验概率
+print(GNB.class_count_)#获取各类标记对应的训练样本数
+print(GNB.theta_)#获取各类标记在各个特征值上的均值
+print(GNB.var_)#获取各个类标记在各个特征上的方差
+
+
+# In[16]:
+
+
+y_pred = GNB.predict(X_test)
+print(y_pred)
+
+
+# In[17]:
+
+
+from sklearn import model_selection  #模型比较和选择包
+from sklearn.metrics import confusion_matrix #计算混淆矩阵，主要来评估分类的准确性
+from sklearn.metrics import accuracy_score #计算精度得分
+
+
+# In[18]:
+
+
+accuracy_score(y_test, y_pred)  #计算准确率
+
+
+# In[19]:
+
+
+print(confusion_matrix(y_true=y_test, y_pred=y_pred))  #计算混淆矩阵
+
+
+# In[ ]:
+
+
+

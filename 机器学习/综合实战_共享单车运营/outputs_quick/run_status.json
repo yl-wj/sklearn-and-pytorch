@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "completed_stages": [
+    "exploration",
+    "gradient_descent",
+    "regression",
+    "classification",
+    "segmentation",
+    "extra_algorithms",
+    "monitoring"
+  ],
+  "elapsed_seconds": 12.96262779999961
+}

@@ -1,0 +1,8 @@
+﻿feature,psi,review_flag,missing_fraction
+temp,0.7578706273270632,True,0.0
+atemp,0.7619365814674924,True,0.0
+hum,0.09494391565154356,False,0.0
+windspeed,0.020680691753111553,False,0.0
+year_index,15.774700414934191,True,0.0
+hour_sin,2.0807139631133342e-05,False,0.0
+hour_cos,5.116716891440084e-05,False,0.0

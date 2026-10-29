@@ -1,0 +1,29 @@
+{
+  "finished_at_utc": "2026-10-23T05:13:15.947365+00:00",
+  "seed": 42,
+  "quick": true,
+  "python": "3.13.16",
+  "versions": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0"
+  },
+  "input_file": "D:\\Python-Project\\numpy-pandas\\机器学习\\综合实战_共享单车运营\\data\\hour.csv",
+  "input_sha256": "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f",
+  "source_sha256": {
+    "classification.py": "ca04245cc8eea951447c3033dacde55b9dc210693e4e1bb94d841103e8afbd1b",
+    "common.py": "a27c6cfe52a1c039cf5c261026858e675c4652e6844d0b87379578dda7fa4aa4",
+    "explore.py": "4b95545d9b57607d9d37c620d20973d3eff29812141f5fa40de8bb83d0ed5101",
+    "extra_algorithms.py": "db9d97ad2f4d04936ec9e5c325207c2e93444b3bc486bec8391e726a73c3281c",
+    "gradient_descent.py": "e0fa40198fe0e978ad2c22045e7dbc763b53486e40b62548a3f2d2abc92ac9f3",
+    "monitor.py": "80c8137970a07bdd15cd3b18efd303608bb3273be85bdee2360fda924348f40f",
+    "predict.py": "09e44457c4b958175f9aa5b42830113fa524bbf4bc8f9f73947d4f558b74dec2",
+    "prepare_data.py": "e5b60aa94df1f64cf53db18600cb83282b3e456e13f23b7581fe8dc8de1ed804",
+    "regression.py": "074619adc5fe5a5c03b12b9b8b88f73992d414fd0742da0b07403b99fccd8707",
+    "run_all.py": "20c1a0f450e387849fc207478717470086b208b4e44f802e3896e6aa2b1509a3",
+    "segmentation.py": "6f7b26a457d32d3d764f8d35622661644a144794b4342d4e533a83e0fa1362e6",
+    "test_workflow.py": "872dadfd7a35b52fa023593ddb211ea06e9dc32f19ebc4ed1ba5820d838486b7"
+  }
+}

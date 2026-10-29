@@ -1,0 +1,38 @@
+{
+  "binary_validation": [
+    {
+      "model": "RBF_SVM",
+      "training_rows": 4000,
+      "validation_accuracy": 0.9013888888888889,
+      "validation_roc_auc": 0.9762852346916674,
+      "validation_average_precision": 0.9759056723165327
+    },
+    {
+      "model": "GaussianNB",
+      "training_rows": 4000,
+      "validation_accuracy": 0.8638888888888889,
+      "validation_roc_auc": 0.8744585228503357,
+      "validation_average_precision": 0.8155286190585725
+    }
+  ],
+  "neural_network": {
+    "training_rows": 4000,
+    "iterations": 161,
+    "reached_iteration_limit": false,
+    "validation_macro_f1": 0.8307091403592463
+  },
+  "anomaly_detection": {
+    "validation_flagged": 116,
+    "validation_flagged_fraction": 0.08055555555555556,
+    "note": "没有人工异常标签，无法报告检测准确率；罕见天气不等于错误，不自动删除。"
+  },
+  "density_clustering": {
+    "sample_rows": 4000,
+    "eps": 0.25,
+    "min_samples": 15,
+    "clusters": 3,
+    "noise_fraction": 0.069,
+    "pca_explained_variance": 0.8227783198850094
+  },
+  "scope": "补充实验只查看验证集，不读取测试集，不修改主项目已经冻结的模型。"
+}

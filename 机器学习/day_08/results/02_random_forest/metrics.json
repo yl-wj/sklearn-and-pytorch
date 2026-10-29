@@ -1,0 +1,11 @@
+{
+  "lesson": "随机森林",
+  "selected_by_validation": "RandomForest",
+  "test": {
+    "accuracy": 0.9722222222222222,
+    "balanced_accuracy": 0.9761904761904763,
+    "macro_f1": 0.974320987654321
+  },
+  "forest_oob_accuracy": 0.9716981132075472,
+  "note": "OOB 只利用各棵树没抽到的训练样本；最终测试集仍单独保留。置换重要性不代表因果影响。"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "requested_lessons": [
+    1,
+    4,
+    8
+  ],
+  "completed": [
+    "01_decision_tree",
+    "04_svm",
+    "08_anomaly_detection"
+  ],
+  "elapsed_seconds": 2.17872669999997
+}
