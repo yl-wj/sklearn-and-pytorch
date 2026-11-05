@@ -34,7 +34,7 @@ print(y_true)
 model = Model()
 
 loss = nn.MSELoss()
-optimizer = optim.SGD(model.parameters(), lr=0.1)
+optimizer = optim.SGD(model.parameters(), lr=0.1,momentum=0.5)
 
 y_pred = model(X)
 print(y_pred)
