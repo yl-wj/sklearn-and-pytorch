@@ -27,8 +27,8 @@ class Model(nn.Module):
 
 
 if __name__ == '__main__':
-    model = Model()
-    x = torch.randn((10, 3))
+    model = Model().to('cuda')
+    x = torch.randn((10, 3)).to('cuda')
     output = model.forward(x)
     print(output)
 
@@ -48,5 +48,5 @@ if __name__ == '__main__':
 
 
     from torchsummary import summary
-    print(summary(model, input_size=(3,), device='cpu'))
+    print(summary(model.to('cuda'), input_size=(3,), device='cuda'))
 
