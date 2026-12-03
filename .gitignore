@@ -1,0 +1,31 @@
+# IDE & editor configs
+.idea/
+.vscode/
+*.iml
+
+# Python caches & notebooks
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Large datasets & trained model weights
+深度学习/data/fashion-mnist_train.csv
+深度学习/data/fashion-mnist_test.csv
+深度学习/data/train.csv
+NLP/word2vec_model.kv
+*.kv
+*.pth
+*.pt
+*.model
+*.ckpt
+*.npz
+*.tgz
+*.tar.gz
+*.zip
+
+# Other unrelated coursework directories
+embedded_labs/
+人工智能原理与应用/
+数字信号处理/
+智能无人系统课程实验/
