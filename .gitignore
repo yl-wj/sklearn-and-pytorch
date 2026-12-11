@@ -29,3 +29,9 @@ embedded_labs/
 人工智能原理与应用/
 数字信号处理/
 智能无人系统课程实验/
+
+# NLP ch03 datasets, generated vocabs/weights & TensorBoard logs
+NLP/ch03_traditional_seq_models/*/data/
+NLP/ch03_traditional_seq_models/*/models/
+logs/
+events.out.tfevents.*
